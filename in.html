@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport"
+          content="width=device-width, initial-scale=1.0">
+
+    <title>Smart Shopping Cart</title>
+
+    <link rel="stylesheet" href="c.css">
+
+    <script src="sct.js" defer></script>
+</head>
+
+<body>
+
+    <header>
+        <h1>ShopEasy</h1>
+
+        <div class="cart-icon">
+            🛒 Cart
+            <span id="cartCount">0</span>
+        </div>
+    </header>
+
+    <section class="hero">
+        <h2>Welcome to ShopEasy</h2>
+        <p>Find your favourite products at great prices.</p>
+    </section>
+
+    <main>
+
+        <h2 class="section-title">Our Products</h2>
+
+        <div id="productContainer"
+             class="product-container">
+        </div>
+
+        <section class="cart-section">
+
+            <h2>Shopping Cart</h2>
+
+            <div id="cartItems">
+                <p>Your cart is empty.</p>
+            </div>
+
+            <div class="cart-summary">
+
+                <h3>
+                    Total Items:
+                    <span id="totalItems">0</span>
+                </h3>
+
+                <h3>
+                    Total Price:
+                    ₹<span id="totalPrice">0.00</span>
+                </h3>
+
+                <button id="checkoutBtn">
+                    Proceed to Checkout
+                </button>
+
+            </div>
+
+        </section>
+
+    </main>
+
+    <!-- Checkout Modal -->
+
+    <div id="checkoutModal" class="modal">
+
+        <div class="modal-content">
+
+            <button id="closeModal"
+                    class="close-btn">×</button>
+
+            <h2>Checkout Preview</h2>
+
+            <p>Review your order before proceeding.</p>
+
+            <div id="checkoutDetails"></div>
+
+            <h3>
+                Grand Total: ₹<span id="modalTotal">0.00</span>
+            </h3>
+
+            <button id="confirmBtn">
+                Confirm Demo Order
+            </button>
+
+            <p id="orderMessage"></p>
+
+        </div>
+
+    </div>
+
+    <footer>
+        <p>© 2026 ShopEasy | Shopping Made Simple</p>
+    </footer>
+
+</body>
+</html>
